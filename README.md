@@ -50,7 +50,7 @@ pip install manim-kotex
 
 The default Hangul font is UnBatang (은바탕), which comes with kotex, so you don't need to install a font. `KoText` doesn't need LaTeX at all.
 
-Requires manim 0.22 or later (tested with 0.22.1).
+Requires manim 0.22 or later, below 0.30 (tested with 0.22.1). The plugin relies on some internals of `MathTex`, and manim 0.30 is a large refactor. The tests already pass on the 0.30.0a1 alpha, but the upper limit stays until 0.30 is released and checked.
 
 ## Notes
 
